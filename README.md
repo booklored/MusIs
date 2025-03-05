@@ -1,4 +1,4 @@
-# Parallax ImageScroll - jQuery plugin
+# flipadelphia
 
 JQuery and amd compatible plugin to create a parallax effect with images. Heavily inspired by the [spotify.com](https://www.spotify.com) website.
 
@@ -115,7 +115,7 @@ $('.img-holder').imageScroll({
 
 Install using bower
 ```sh
-bower install Parallax-ImageScroll
+bower install flipadelphia
 ```
 
 ### Requirements
